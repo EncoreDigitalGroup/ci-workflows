@@ -1,12 +1,12 @@
 module github.com/EncoreDigitalGroup/ci-workflows/actions/github/formatPullRequestTitle
 
-go 1.24.1
+go 1.25.0
 
 require (
 	github.com/EncoreDigitalGroup/golib v0.1.1
 	github.com/google/go-github/v70 v70.0.0
 	golang.org/x/oauth2 v0.28.0
-	golang.org/x/text v0.23.0
+	golang.org/x/text v0.39.0
 )
 
 require (
